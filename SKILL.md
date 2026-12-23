@@ -23,6 +23,8 @@ Reproduce the problem or identify concrete evidence in code, logs, or a screensh
 
 ## Example
 
+For complete examples covering windows, toggles, sliders, dropdowns, multi-select dropdowns, and nested tabs, read [examples.md](examples.md). These examples use Dear ImGui's public C++ API and should be adapted to the installed version and application.
+
 This example assumes the caller owns `state`, starts an ImGui frame, and renders it using an existing backend. Adapt labels and behavior to the task.
 
 ```cpp

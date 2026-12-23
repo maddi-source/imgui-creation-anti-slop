@@ -20,6 +20,25 @@ Create clear, maintainable immediate-mode interfaces. Identify the user's langua
 - Use tables, child regions, available width, and style metrics for layout. Keep colors, spacing, rounding, and typography consistent. Respect DPI scaling, text size, long labels, and resizable windows. Inspect actual rendering at representative sizes when possible and fix uneven spacing, clipped elements, and misaligned edges. Do not claim pixel-perfect rendering without visual verification.
 - Keep platform and renderer initialization, frame lifecycle, input capture, and cleanup correct for the chosen backend. Honor the project's license and retain notices when reusing third-party code.
 
+## Comment style
+
+Use brief section comments when they help organize meaningful blocks. Avoid narrating obvious statements or adding comments to every line. Explain non-obvious decisions when necessary. Use C++ comment syntax and choose labels that match the actual code, for example:
+
+```cpp
+// Conditions
+// Window
+// Library
+// Variables
+// Color picker
+// Component
+// Other
+// Holder
+// Image holders
+// Library element functions
+```
+
+These are examples, not mandatory sections. Follow existing project conventions and omit labels that do not apply.
+
 ## Debugging and verification
 
 Reproduce the problem or identify concrete evidence in code, logs, or a screenshot. Trace state, widget IDs, layout constraints, input routing, and the frame lifecycle to distinguish the cause from a symptom. Check for ID collisions and unbalanced stacks. Correct the cause rather than masking it with arbitrary offsets or delays. Verify affected controls, resizing, interaction, and any relevant build checks. Use the built-in metrics and ID diagnostics when available. Clearly state what could not be run or visually checked.
